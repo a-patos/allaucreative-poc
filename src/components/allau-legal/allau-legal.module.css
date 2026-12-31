@@ -1,0 +1,130 @@
+.root {
+  background: #faf6f1;
+  color: #3a302d;
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f7efe8 0%, #faf6f1 100%);
+  padding: 64px 24px 52px;
+  text-align: center;
+  border-bottom: 1px solid rgba(196, 138, 123, 0.18);
+}
+
+.heroIn {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #a86b5c;
+  margin: 0 0 8px;
+}
+
+.kicker {
+  font-family: "Allura", "Cormorant Garamond", cursive;
+  font-size: 34px;
+  color: #c48a7b;
+  margin: 0 0 6px;
+  line-height: 1.1;
+}
+
+.title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(34px, 4.5vw, 52px);
+  font-weight: 500;
+  color: #3a302d;
+  margin: 0 0 14px;
+  line-height: 1.12;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b5b55;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.bodySec {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 52px 24px 72px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(196, 138, 123, 0.2);
+  border-radius: 18px;
+  padding: clamp(24px, 4vw, 48px);
+  box-shadow: 0 10px 30px rgba(58, 48, 45, 0.05);
+}
+
+.rich h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #3a302d;
+  margin: 30px 0 10px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(196, 138, 123, 0.16);
+}
+
+.rich h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.rich h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #5c4942;
+  margin: 20px 0 8px;
+}
+
+.rich p,
+.rich li {
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: #4f423d;
+  margin: 0 0 12px;
+}
+
+.rich ul {
+  padding-left: 20px;
+  margin: 0 0 16px;
+}
+
+.rich a {
+  color: #a86b5c;
+  text-decoration: underline;
+}
+
+.backWrap {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.backBtn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 999px;
+  border: 1px solid #c48a7b;
+  color: #a86b5c;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.backBtn:hover {
+  background: #c48a7b;
+  color: #ffffff;
+}

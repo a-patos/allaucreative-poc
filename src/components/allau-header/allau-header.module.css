@@ -1,0 +1,256 @@
+.root {
+  width: 100%;
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #242B33;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 9000;
+}
+.root * { box-sizing: border-box; }
+.announce {
+  background: #0E4F78;
+  color: #F4F9FC;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  padding: 8px 16px;
+  line-height: 1.4;
+}
+.announce strong { color: #E7D4B1; font-weight: 500; }
+.hdr {
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid #E5EBF0;
+  padding: 12px 24px;
+  box-shadow: 0 4px 18px rgba(14, 79, 120, 0.05);
+}
+.hdrIn {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: #242B33;
+  flex-shrink: 0;
+}
+.brandLogo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #E7D4B1;
+  box-shadow: 0 4px 12px rgba(14, 79, 120, 0.14);
+  display: block;
+}
+.brandName {
+  display: block;
+  font-family: "Allura", "Cormorant Garamond", cursive;
+  font-size: 31px;
+  line-height: 0.95;
+  color: #0E4F78;
+  font-weight: 400;
+}
+.brandSub {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: #5F6C7A;
+  margin-top: 3px;
+  font-weight: 500;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 12.5px;
+  font-weight: 400;
+}
+.nav li { position: relative; margin: 0; padding: 0; }
+.navLink {
+  text-decoration: none;
+  color: #242B33;
+  padding: 6px 2px;
+  display: inline-block;
+  transition: color 0.2s;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+.navLink:hover, .active {
+  color: #0E4F78;
+  font-weight: 500;
+  border-bottom-color: #C6A26B;
+}
+.moreWrap { position: relative; }
+.moreBtn {
+  background: none;
+  border: none;
+  font: inherit;
+  color: #242B33;
+  cursor: pointer;
+  padding: 6px 2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.moreBtn:hover { color: #0E4F78; }
+.moreMenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 210px;
+  background: #ffffff;
+  border: 1px solid #E5EBF0;
+  border-top: 2px solid #C6A26B;
+  border-radius: 10px;
+  box-shadow: 0 14px 32px rgba(14, 79, 120, 0.14);
+  padding: 8px;
+  z-index: 9500;
+}
+.moreWrap:hover .moreMenu, .moreOpen .moreMenu { display: block; }
+.moreLink {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  color: #242B33;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.moreLink:hover, .activeMore { background: #F2F6F9; color: #0E4F78; font-weight: 500; }
+.hdrCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #0E4F78;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(14, 79, 120, 0.2);
+  transition: background 0.2s, transform 0.2s;
+  flex-shrink: 0;
+}
+.hdrCta:hover { background: #2474A5; transform: translateY(-1px); }
+.mobActions { display: none; align-items: center; gap: 8px; }
+.mobCta {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: #0E4F78;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.burger {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid #C6A26B;
+  background: #FAF9F7;
+  color: #0E4F78;
+  font-size: 18px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+.drawer {
+  display: none;
+  background: #FAF9F7;
+  border-top: 1px solid #E5EBF0;
+  border-bottom: 2px solid #C6A26B;
+  padding: 12px 16px 18px;
+  box-shadow: 0 16px 32px rgba(14, 79, 120, 0.16);
+}
+.drawerOpen { display: block; }
+.drawerLink {
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  color: #242B33;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 500;
+  border-bottom: 1px solid #EBF0F4;
+}
+.drawerActive { color: #0E4F78; background: #F2F6F9; }
+.drawerCta {
+  display: block;
+  padding: 11px;
+  border-radius: 8px;
+  margin-top: 10px;
+  background: #0E4F78;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+.drawerSocial {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  justify-content: center;
+  font-size: 12px;
+}
+.drawerSocial a {
+  border: 1px solid #D3DEE7;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #0E4F78;
+  text-decoration: none;
+}
+.whatsappBtn {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 9999;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25D366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+.whatsappBtn:hover { transform: scale(1.06); }
+@media (max-width: 1060px) {
+  .nav, .hdrCta { display: none; }
+  .mobActions { display: flex; }
+  .hdr { padding: 10px 14px; }
+}
+@media (max-width: 600px) {
+  .announce { font-size: 10.5px; padding: 6px 10px; }
+  .brandLogo { width: 34px; height: 34px; }
+  .brandName { font-size: 23px; }
+  .brandSub { font-size: 7px; letter-spacing: 0.08em; }
+  .whatsappBtn { bottom: 16px; left: 16px; right: auto; width: 48px; height: 48px; }
+  .whatsappBtn svg { width: 26px; height: 26px; }
+}
